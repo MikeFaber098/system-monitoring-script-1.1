@@ -1,0 +1,8 @@
+{
+  "cpu_threshold": 80.0,
+  "mem_threshold": 80.0,
+  "disk_threshold": 85.0,
+  "write_alerts": true,
+  "sample_interval_seconds": 0,
+  "disk_path": "/"
+}
